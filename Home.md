@@ -1,1 +1,1 @@
-Welcome to the doordart2 wiki!
+Introducing DoorDart presenting a vibrant platform where users can effortlessly browse and order from their favorite restaurants. Leveraging Express, JavaScript, React, Redux, HTML/XML, and CSS, DoorDart delivers a smooth and intuitive user experience for discovering culinary delights and placing orders with ease. Step into the world of DoorDart to explore a diverse array of dining options and satisfy your cravings with just a few clicks.
